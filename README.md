@@ -32,6 +32,12 @@ Prognose des stündlichen Verkehrsaufkommens auf der Interstate 94 mit Azure Aut
 - Demo-Video: [`medien/Traffic_Volume_Prediction_Demo_AnnaNikitaMueller.mp4`](./medien/Traffic_Volume_Prediction_Demo_AnnaNikitaMueller.mp4)
 - Details: [`azure_info/README.md`](traffic_volume_prediction/README.md)
 
+## Auftrag 3 – Umsetzung Supply Chain Vulnerability (Security)
+Sicherheitsüberprüfung des in Auftrag 1 entwickelten Arbeitszeit- und Lohnrechners mittels pip-audit und Bandit, inklusive Behebung erkannter Sicherheitslücken in Python-Abhängigkeiten. Ergänzend wurden die Sicherheitsüberprüfungen mittels GitHub Actions automatisiert.
+- Demo-Video: ??
+- Details: security_supplychain/README.md
+
+
 ## Hilfsmittelverzeichnis
 
 | Hilfsmittel | Verwendung |

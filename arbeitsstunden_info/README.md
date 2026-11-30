@@ -33,6 +33,11 @@ Im Projekt-Root ausführen:
 uvicorn arbeitsstunden_info.main:app --reload
 ```
 
+oder: 
+```bash
+python -m uvicorn arbeitsstunden_info.main:app --reload
+```
+
 - Web-UI: [http://127.0.0.1:8000/](http://127.0.0.1:8000/)
 - Interaktive API-Doku (Swagger): [http://127.0.0.1:8000/docs](http://127.0.0.1:8000/docs)
 
