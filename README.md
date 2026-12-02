@@ -14,15 +14,26 @@ Ab Auftrag 1.2 (Cloud) erweitere ich diesen Workflow um kurzlebige Feature-Branc
 ![Branching-Modell mit main, dev und Feature-Branches](medien/GitBranches.png)
 
 - `autocomplete` – Feature-Branch für den CSV-/Excel-Export der Berechnungen (in `dev` gemerged)
+- `automl` - Azure ML Auftrag 2 (in `dev` gemerged)
 
 So festige ich gleichzeitig meine Git-Kenntnisse im Terminal.
 
+## Repository-Struktur
+
+```text
+ai_operations_hs26/
+├── arbeitsstunden_info/        # Auftrag 1 – DevOps
+├── traffic_volume_prediction/  # Auftrag 2 – Azure ML
+├── security/                   # Auftrag 3 – AIOps Security
+├── medien/                     # Videos und Dokumentation
+└── .github/workflows/          # Automatisierte Sicherheitsscans
+```
 
 ## Auftrag 1 – DevOps
 
 Arbeitszeit- und Lohnrechner für mehrere Arbeitgeber, bereitgestellt als REST-API mit FastAPI – lokal sowie in der Cloud auf render.com.
 
-- Webseite: https://ai-operations-hs26.onrender.com
+- Render Webseite: https://ai-operations-hs26.onrender.com
 - Details: [`arbeitsstunden_info/README.md`](./arbeitsstunden_info/README.md)
 
 ## Auftrag 2 – Azure Machine Learning
@@ -33,10 +44,20 @@ Prognose des stündlichen Verkehrsaufkommens auf der Interstate 94 mit Azure Aut
 - Details: [`azure_info/README.md`](traffic_volume_prediction/README.md)
 
 ## Auftrag 3 – Umsetzung Supply Chain Vulnerability (Security)
-Sicherheitsüberprüfung des in Auftrag 1 entwickelten Arbeitszeit- und Lohnrechners mittels pip-audit und Bandit, inklusive Behebung erkannter Sicherheitslücken in Python-Abhängigkeiten. Ergänzend wurden die Sicherheitsüberprüfungen mittels GitHub Actions automatisiert.
-- Demo-Video: ??
-- Details: security_supplychain/README.md
 
+Sicherheitsüberprüfung des Arbeitszeit- und Lohnrechners mittels
+pip-audit und Bandit, Behebung erkannter Sicherheitslücken und
+Automatisierung der Sicherheitsüberprüfungen mit GitHub Actions.
+Ergänzend wurde ein Guardrail zur Maskierung vertraulicher
+Informationen mittels Regex-Regeln umgesetzt.
+
+- [Demo-Video: Supply Chain Security](./medien/Stundenzettel_SupplyChainVulnerability_AnnaNikitaMueller.mp4)
+- [Demo-Video: Guardrail](./medien/UmsetzungGuardrail_AnnaNikitaMueller.mp4)
+- [Details](./security/README.md)
+
+## Dokumentation
+
+- [Schriftliche Dokumentation zu den Aufträgen 1–3 (PDF)](./medien/Dokumentation.pdf)
 
 ## Hilfsmittelverzeichnis
 
@@ -47,5 +68,8 @@ Sicherheitsüberprüfung des in Auftrag 1 entwickelten Arbeitszeit- und Lohnrech
 | Claude | Überarbeitung der Notebook-Texte und sichere Auslagerung des API-Keys in eine `.env`-Datei |
 | Claude | Erstellung der README-Dokumentation auf Basis eigener Notizen über alle Aufträge |
 | ChatGPT | Generierung von Datenvisualisierung im Auftrag 2 nach eigenen Vorgaben («Vibe Coding») |
+| ChatGPT | Schritt-für-Schritt-Mentoring bei der Sicherheitsüberprüfung, Behebung von Sicherheitslücken und Einrichtung von GitHub Actions in Auftrag 3 |
+| ChatGPT | Erstellung der README-Dokumentation für Auftrag 3 auf Basis eigener Notizen |
+
 
 Die betroffenen Dateien pro Auftrag sind im jeweiligen Unter-README aufgeführt.
