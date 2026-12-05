@@ -127,12 +127,3 @@ Mein erster Ansatz war ein separater Endpunkt (`/csv-ausfuellen`) für den Batch
 Im Nachhinein zeigte sich, dass die Batch-Verarbeitung für meinen eigentlichen Bedarf gar nicht nötig war. Für den typischen Fall – eine einzelne Berechnung zum bestehenden Verlauf hinzufügen – reichte eine deutlich einfachere Lösung direkt im Browser, ganz ohne zusätzlichen Endpunkt. Ich habe den Endpunkt deshalb wieder entfernt. Die wichtigste Erkenntnis daraus: zuerst den tatsächlichen Anwendungsfall klären, dann die Lösung wählen – nicht umgekehrt.
 
 Beim Deployment gab es zudem eine Stolperfalle: Der erste Build schlug fehl, weil ich die Python-Version nicht festgelegt hatte und render.com standardmässig eine neuere Version wählte, für die eines meiner Pakete nicht kompilierbar war. Eine `.python-version`-Datei im Projekt-Root mit derselben Version wie meine lokale Umgebung (3.12) hat das Problem gelöst. Seither achte ich darauf, dass lokale und Cloud-Umgebung möglichst identisch sind.
-
-## Anhang 2: Deployment
-TODO:
-- [x]Lokal Auftrag erledigen
-- [x]README Dokumentation erstellen
-- [x]Code noch kommentieren
-- [x]automatisiertes Ausfüllen des Stundenzettels
-- [x]README Abschnitt bei Auftrag 1.2 verbessern
-- [x]Cloud Auftrag erledigen
