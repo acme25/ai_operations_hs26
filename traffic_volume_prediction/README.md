@@ -3,10 +3,7 @@
 Prognose des stündlichen Verkehrsaufkommens auf der Interstate 94 in Minneapolis (USA) mit Azure AutoML – trainiert, als Online Endpoint bereitgestellt und über ein Jupyter Notebook per REST-API aufgerufen.
 
 ## Demo-Video
-
-<video controls src="../medien/Traffic_Volume_Prediction_Demo_AnnaNikitaMueller.mp4" title="Traffic Volume Prediction – Demo"></video>
-
-Falls das Video nicht angezeigt wird: [Video herunterladen](../medien/Traffic_Volume_Prediction_Demo_AnnaNikitaMueller.mp4)
+- [Umsetzung Azure ML](../medien/Traffic_Volume_Prediction_Demo_AnnaNikitaMueller.mp4)
 
 ## Inhalt
 
