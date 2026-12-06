@@ -5,7 +5,7 @@
 ## Erklärvideos
 
 - [Umsetzung Supply Chain Security](../medien/Stundenzettel_SupplyChainVulnerability_AnnaNikitaMueller.mp4)
-- [Umsetzung Guardrail](./medien/UmsetzungGuardrail_AnnaNikitaMueller.mp4)
+- [Umsetzung Guardrail](../medien/UmsetzungGuardrail%20_AnnaNikitaMueller.mp4)
 
 ## 1. Supply Chain Security
 
@@ -92,6 +92,9 @@ JanAI wurde mittels API-Key mit dem AI-Gateway verbunden und ein Test-Prompt mit
 
 **Ergebnis:** Die Maskierung war erfolgreich. JanAI löste jedoch eine Websuche nach einem Platzhalter aus, anstatt den Lohn zu berechnen.
 
+<img width="1011" height="605" alt="image" src="https://github.com/user-attachments/assets/ff3daffa-7fae-4451-876f-021a4ae8c0c8" />
+
+
 ### Grenzen
 
 Regex-Regeln erkennen nur vordefinierte Zeichenmuster. Abweichende Schreibweisen oder Angaben im Fliesstext werden möglicherweise nicht erkannt. Eine mögliche Erweiterung wäre Named Entity Recognition (NER).
@@ -103,15 +106,3 @@ Regex-Regeln erkennen nur vordefinierte Zeichenmuster. Abweichende Schreibweisen
 | ChatGPT | Mentoring bei der Toolauswahl, Fehlerbehebung und Interpretation der Ergebnisse | Supply Chain Security |
 | ChatGPT | Generierung und Erläuterung des Workflows | `security.yml` |
 | ChatGPT | Strukturierung und sprachliche Überarbeitung | `README.md` |
-
-## Anhang 1: Aufgabenfortschritt
-
-- [x] Sicherheitstools recherchieren und auswählen
-- [x] Python-Abhängigkeiten überprüfen
-- [x] Erkannte Sicherheitslücken beheben
-- [x] Erneuten Sicherheitsscan und Funktionstest durchführen
-- [x] Python-Code mit Bandit überprüfen
-- [x] Sicherheitsüberprüfung automatisieren
-- [x] Guardrail umsetzen und testen
-- [x] Grenzen des Guardrails analysieren
-- [x] SHA-256-Hash der finalen ZIP-Abgabedatei erstellen und versenden
