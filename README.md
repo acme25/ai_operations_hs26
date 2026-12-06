@@ -34,14 +34,14 @@ ai_operations_hs26/
 Arbeitszeit- und Lohnrechner für mehrere Arbeitgeber, bereitgestellt als REST-API mit FastAPI – lokal sowie in der Cloud auf render.com.
 
 - Render Webseite: https://ai-operations-hs26.onrender.com
-- Details: [`arbeitsstunden_info/README.md`](./arbeitsstunden_info/README.md)
+- [Projektdokumentation](./arbeitsstunden_info/README.md)
 
 ## Auftrag 2 – Azure Machine Learning
 
 Prognose des stündlichen Verkehrsaufkommens auf der Interstate 94 mit Azure AutoML (LightGBM), bereitgestellt als Online Endpoint und abgefragt über ein Jupyter Notebook.
 
-- Demo-Video: [`medien/Traffic_Volume_Prediction_Demo_AnnaNikitaMueller.mp4`](./medien/Traffic_Volume_Prediction_Demo_AnnaNikitaMueller.mp4)
-- Details: [`azure_info/README.md`](traffic_volume_prediction/README.md)
+- [Demo-Video: Traffic Volume Prediction](./medien/Traffic_Volume_Prediction_Demo_AnnaNikitaMueller.mp4)
+- [Projektdokumentation](./traffic_volume_prediction/README.md)
 
 ## Auftrag 3 – Umsetzung Supply Chain Vulnerability (Security)
 
@@ -52,12 +52,12 @@ Ergänzend wurde ein Guardrail zur Maskierung vertraulicher
 Informationen mittels Regex-Regeln umgesetzt.
 
 - [Demo-Video: Supply Chain Security](./medien/Stundenzettel_SupplyChainVulnerability_AnnaNikitaMueller.mp4)
-- [Demo-Video: Guardrail](./medien/UmsetzungGuardrail_AnnaNikitaMueller.mp4)
-- [Details](./security/README.md)
+- [Demo-Video: Umsetzung Guardrail](./medien/UmsetzungGuardrail%20_AnnaNikitaMueller.mp4)
+- [Projektdokumentation](./security/README.md)
 
 ## Dokumentation
 
-- [Schriftliche Dokumentation zu den Aufträgen 1–3 (PDF)](./medien/Dokumentation.pdf)
+- [Schriftliche Projektdokumentation (PDF)](./medien/Dokumentation.pdf)
 
 ## Hilfsmittelverzeichnis
 
