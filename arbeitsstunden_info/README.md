@@ -13,8 +13,8 @@ Eine kleine REST-API, die Arbeitszeit und Lohn für mehrere Arbeitgeber berechne
 
 ### Kurzes Erklärvideo
 
-- Umsetzung lokal: [Video öffnen](../medien/Stundenzettel_AnnaNikitaMueller.mp4)
-- Umsetzung Cloud: [Video öffnen](../medien/Stundenzettel_cloud_AnnaNikitaMueller.mp4)
+- [Umsetzung lokal](../medien/Stundenzettel_AnnaNikitaMueller.mp4)
+- [Umsetzung Cloud](../medien/Stundenzettel_cloud_AnnaNikitaMueller.mp4)
 
 ## Setup
 
@@ -108,22 +108,3 @@ Hinweis: Im Free Tier schläft der Dienst nach längerer Inaktivität ein. Der e
 | Claude | Schritt-für-Schritt-Mentoring beim eigenständigen Programmieren: Code-Reviews, Fehleranalyse, Diskussion von Design-Entscheidungen | Business-Logik in `classes.py`, API-Anbindung in `main.py` |
 | Claude | Vollständige Generierung der Web-Oberfläche HTML nach eigenen Vorgaben ("Vibe Coding") | `index.html` inkl. Exportfunktion |
 | Claude | Erstellung der README-Dokumentation basierend auf eigenen Notizen und dem Projektverlauf | `README.md` |
-
-## Anhang 1: Meine Learnings aus Auftrag 1.1 (lokal)
-
-Das Tool ist schrittweise gewachsen: von simplem Input (Arbeitgeber, Start/Ende) über Pausenzeit und Monats-Soll bis zu optionalen Sozialabzügen (AHV/IV/EO, ALV) – relevant gerade für Studierende, die ihre AHV-Beitragspflicht im Blick behalten müssen. Der Wochenendzuschlag wird bewusst aus dem Datum abgeleitet statt manuell abgefragt, damit das Tool weniger Eingaben braucht und «mitdenkt».
-
-**Wichtigste Erkenntnisse:**
-- Pydantic-Modelle sind ein statischer Bauplan – Felder lassen sich nicht per `if` bedingt definieren; für optionale Werte braucht es `Optional` aus `typing`.
-- `timedelta` (Zeitspanne) und `datetime` (Zeitpunkt) sind unterschiedliche Konzepte – entscheidend für korrekte Berechnungen über Mitternacht hinweg.
-- Formatierung (z. B. Datumsdarstellung) gehört in die Anzeige, nicht ins Datenmodell.
-
-## Anhang 2: Meine Learnings aus Auftrag 1.2 (Cloud)
-
-Ich wollte vor allem, dass sich das Ergebnis direkt weiterverwenden lässt, statt den JSON-Output manuell in Excel zu kopieren.
-
-Mein erster Ansatz war ein separater Endpunkt (`/csv-ausfuellen`) für den Batch-Import mehrerer Zeilen aus einer CSV- oder Excel-Datei – bewusst getrennt vom Haupt-Endpunkt, damit ein Fehler beim Einlesen nicht die normale Berechnung beeinträchtigt. Dieser Teil war fachlich anspruchsvoll, und ich war hier stärker auf Claude angewiesen als bei der übrigen Logik.
-
-Im Nachhinein zeigte sich, dass die Batch-Verarbeitung für meinen eigentlichen Bedarf gar nicht nötig war. Für den typischen Fall – eine einzelne Berechnung zum bestehenden Verlauf hinzufügen – reichte eine deutlich einfachere Lösung direkt im Browser, ganz ohne zusätzlichen Endpunkt. Ich habe den Endpunkt deshalb wieder entfernt. Die wichtigste Erkenntnis daraus: zuerst den tatsächlichen Anwendungsfall klären, dann die Lösung wählen – nicht umgekehrt.
-
-Beim Deployment gab es zudem eine Stolperfalle: Der erste Build schlug fehl, weil ich die Python-Version nicht festgelegt hatte und render.com standardmässig eine neuere Version wählte, für die eines meiner Pakete nicht kompilierbar war. Eine `.python-version`-Datei im Projekt-Root mit derselben Version wie meine lokale Umgebung (3.12) hat das Problem gelöst. Seither achte ich darauf, dass lokale und Cloud-Umgebung möglichst identisch sind.
